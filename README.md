@@ -42,7 +42,7 @@ Staff / Principal Platform Engineering roles at AI-native companies in the Denve
 
 If my work resonates, let's talk.
 
-- 📍 Denver, CO (Thornton)
+- 📍 Denver, CO
 - 💼 [linkedin.com/in/abbymalson](https://www.linkedin.com/in/abbymalson/)
 - 🤖 [ergon-automation-labs](https://github.com/ergon-automation-labs)
 
