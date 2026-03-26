@@ -10,7 +10,19 @@ I think in systems. I design contracts before writing code. I have strong opinio
 
 ## What I'm Working On
 
-My current work lives at **[ergon-automation-labs](https://github.com/ergon-automation-labs)** — an org I founded to build Bot Army, a personal operating system for attention management built on Elixir/BEAM, NATS, SaltStack, and a push/pull surface philosophy.
+My current work lives at **[ergon-automation-labs](https://github.com/ergon-automation-labs)** — an org I founded to build Bot Army, a 55+ repo personal operating system for attention management built on Elixir/BEAM, NATS, SaltStack, and a push/pull surface philosophy.
+
+### Public Distributions
+
+I share parts of the system that others can use:
+- **[portable_job_applications](https://github.com/ergon-automation-labs/portable_job_applications)** — Self-hosted job search + recommendation engine
+- **[portable_job_applications_tui](https://github.com/ergon-automation-labs/portable_job_applications_tui)** — Terminal UI for job management
+- **[portable_llm_proxy](https://github.com/ergon-automation-labs/portable_llm_proxy)** — Multi-model LLM routing via NATS
+
+### Transparency
+
+- **[public_view](https://github.com/ergon-automation-labs/public_view)** — Live metrics on what's being built and deployed
+- [YouTube (@AbbyMalson3)](https://www.youtube.com/@AbbyMalson3) — Deep dives on design decisions and live building sessions
 
 → **[See the full project portfolio at ergon-automation-labs](https://github.com/ergon-automation-labs)**
 
