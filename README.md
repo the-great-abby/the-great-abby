@@ -2,7 +2,7 @@
 
 > *Attention is finite. Information shouldn't have to be.*
 
-I'm a platform and infrastructure engineer with 25 years of systems experience. I build things that make engineers — and people — function better. Not because it's my job title. Because it's the problem I find genuinely interesting.
+I'm a platform and infrastructure engineer. I build things that make engineers — and people — function better. Not because it's my job title. Because it's the problem I find genuinely interesting.
 
 I think in systems. I design contracts before writing code. I have strong opinions about the difference between infrastructure that *enables* people and infrastructure that just keeps the lights on.
 
