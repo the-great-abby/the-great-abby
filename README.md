@@ -2,25 +2,31 @@
 
 > *Attention is finite. Information shouldn't have to be.*
 
-I'm a platform and infrastructure engineer with 25 years of systems experience. I build things that make engineers — and people — function better. Not because it's my job title. Because it's the problem I find genuinely interesting.
+I am an **Agentic Systems Architect**. I build the reliability layer that makes autonomous AI fleets production-ready. I don't just build agents; I build the systems that ensure they are verifiable, durable, and safe for production.
 
-I think in systems. I design contracts before writing code. I have strong opinions about the difference between infrastructure that *enables* people and infrastructure that just keeps the lights on.
+I think in systems. I design contracts before writing code. I've spent my career moving from "keeping the lights on" to defining the standards for how AI and humans co-operate on complex infrastructure.
 
 ---
 
 ## What I'm Working On
 
-My current work lives at **[ergon-automation-labs](https://github.com/ergon-automation-labs)** — an org I founded to build Bot Army, a 55+ repo personal operating system for attention management built on Elixir/BEAM, NATS, SaltStack, and a push/pull surface philosophy.
+My current work lives at **[ergon-automation-labs](https://github.com/ergon-automation-labs)**. 
+
+I'm using the **Bot Army**—a 85+ repo distributed operating system—as a provenance lab to develop the **Agent-Operable Standard**. The goal is to move the industry from "Black Box" repositories (which are liabilities) to "Operable Assets" that can be safely maintained by autonomous agents.
+
+### The Agent-Operable Standard
+I'm codifying a framework for AI-native infrastructure based on three pillars:
+- **Semantic Navigation**: Moving from text search to graph navigation.
+- **Proof-of-Validation**: Moving from trusting the model to verifying the artifact.
+- **Operational Contracts**: Moving from manual procedures to stable execution surfaces.
 
 ### Public Distributions
-
 I share parts of the system that others can use:
 - **[portable_job_applications](https://github.com/ergon-automation-labs/portable_job_applications)** — Self-hosted job search + recommendation engine
 - **[portable_job_applications_tui](https://github.com/ergon-automation-labs/portable_job_applications_tui)** — Terminal UI for job management
 - **[portable_llm_proxy](https://github.com/ergon-automation-labs/portable_llm_proxy)** — Multi-model LLM routing via NATS
 
 ### Transparency
-
 - **[public_view](https://github.com/ergon-automation-labs/public_view)** — Live metrics on what's being built and deployed
 - [YouTube (@AbbyMalson3)](https://www.youtube.com/@AbbyMalson3) — Deep dives on design decisions and live building sessions
 
@@ -41,18 +47,16 @@ Notable prior work:
 
 ## How I Think
 
-- **Schema-first.** Contracts between services are interfaces between teams.
+- **Provenance-first.** Intelligence is a liability if it cannot be traced to a commit, a log, or a measurement.
+- **Architecture > Prompting.** Reliability is an architectural property, not a prompt engineering trick.
 - **Push vs. pull is a design decision.** Interrupts should earn their interruption.
 - **Operational clarity is a feature.** If on-call is miserable, the system has a design problem.
-- **Boring technology is a deliberate choice.** I reach for interesting technology when the problem actually demands it.
 
 ---
 
 ## Currently Open To
 
-Staff / Principal Platform Engineering roles at AI-native companies in the Denver area or remote.
-
-If my work resonates, let's talk.
+I am initiating **technical exchanges** with founders and technical leads who are struggling with the "Reliability Gap" in their autonomous AI fleets. If you're moving past the demo phase and into production-grade agency, let's exchange notes.
 
 - 📍 Denver, CO
 - 💼 [linkedin.com/in/abbymalson](https://www.linkedin.com/in/abbymalson/)
@@ -60,4 +64,4 @@ If my work resonates, let's talk.
 
 ---
 
-<sub>Last updated March 2026</sub>
+<sub>Last updated December 2026</sub>
